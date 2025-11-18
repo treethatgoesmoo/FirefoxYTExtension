@@ -1,0 +1,24 @@
+# Extension package
+*.zip
+*.xpi
+
+# Icon files (until custom ones are added)
+icons/*.png
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
